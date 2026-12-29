@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas Saya · Tenggat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'paper': '#F5F7F7',
+        'on-paper': '#132426',
+        'surface': '#FFFFFF',
+        'on-surface': '#132426',
+        'line': '#D9E0E0',
+        'control': '#7C8B8D',
+        'ink': '#132426',
+        'muted': '#566669',
+        'primary': '#0F5C5C',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#DDEDEB',
+        'on-primary-soft': '#132426',
+        'day-h': '#F2B705',
+        'on-day-h': '#132426',
+        'danger': '#B3261E',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FBE4E1',
+        'on-danger-soft': '#B3261E',
+        'warning': '#7A5200',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFF1C7',
+        'on-warning-soft': '#7A5200',
+        'success': '#1F6B3A',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DFF2E4',
+        'on-success-soft': '#1F6B3A',
+        'info': '#2A4B9B',
+        'on-info': '#FFFFFF',
+        'info-soft': '#E3EAFB',
+        'on-info-soft': '#2A4B9B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '10px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'ruler-shift': '250ms',
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'ruler-shift': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'ruler-shift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div class="min-h-[884px] flex flex-col pb-[72px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Header HP -->
+    <header class="bg-surface border-b border-line px-lg py-md flex items-center justify-between">
+      <div>
+        <h1 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Tugas saya</h1>
+        <p class="font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">Nadia · 10 Nov 2026</p>
+      </div>
+      <span class="px-sm py-xs rounded-sm bg-primary-soft text-primary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">5 aktif</span>
+    </header>
+
+    <!-- Daftar Tugas Dikelompokkan -->
+    <main class="flex-1 flex flex-col gap-lg p-lg">
+      <!-- Kelompok 1: Terlambat -->
+      <section aria-label="Tugas terlambat" class="flex flex-col gap-xs">
+        <div class="flex items-center justify-between px-xs">
+          <h2 class="font-label text-label-sm text-on-danger-soft font-semibold" data-design-text-token="label-sm">Terlambat (1)</h2>
+        </div>
+        <div class="bg-surface border border-line rounded divide-y divide-line">
+          <label class="min-h-[56px] px-md py-sm flex items-center gap-sm cursor-pointer">
+            <span class="w-[44px] h-[44px] shrink-0 flex items-center justify-center">
+              <input type="checkbox" class="w-5 h-5 rounded-sm border-control text-primary focus:ring-primary">
+            </span>
+            <span class="flex-1 min-w-0">
+              <span class="block font-body text-body-lg text-ink font-medium" data-design-text-token="body-lg">Konfirmasi pembicara</span>
+              <span class="block font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">Info Session · H-14, 8 Nov</span>
+            </span>
+            <span class="px-sm py-xs rounded-sm bg-danger-soft text-on-danger-soft font-label text-label-sm shrink-0" data-design-text-token="label-sm">Terlambat</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Kelompok 2: Hari ini -->
+      <section aria-label="Tugas hari ini" class="flex flex-col gap-xs">
+        <div class="flex items-center justify-between px-xs">
+          <h2 class="font-label text-label-sm text-muted font-semibold" data-design-text-token="label-sm">Hari ini (0)</h2>
+        </div>
+        <div class="bg-surface border border-line rounded px-lg py-md">
+          <p class="font-body text-body-md text-muted" data-design-text-token="body-md">Tidak ada tugas jatuh tempo hari ini.</p>
+        </div>
+      </section>
+
+      <!-- Kelompok 3: Minggu ini -->
+      <section aria-label="Tugas minggu ini" class="flex flex-col gap-xs">
+        <div class="flex items-center justify-between px-xs">
+          <h2 class="font-label text-label-sm text-ink font-semibold" data-design-text-token="label-sm">Minggu ini (2)</h2>
+        </div>
+        <div class="bg-surface border border-line rounded divide-y divide-line">
+          <label class="min-h-[56px] px-md py-sm flex items-center gap-sm cursor-pointer">
+            <span class="w-[44px] h-[44px] shrink-0 flex items-center justify-center">
+              <input type="checkbox" class="w-5 h-5 rounded-sm border-control text-primary focus:ring-primary">
+            </span>
+            <span class="flex-1 min-w-0">
+              <span class="block font-body text-body-lg text-ink font-medium" data-design-text-token="body-lg">Unggah postingan publikasi</span>
+              <span class="block font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">Info Session · H-10, 12 Nov</span>
+            </span>
+            <span class="px-sm py-xs rounded-sm bg-info-soft text-on-info-soft font-label text-label-sm shrink-0" data-design-text-token="label-sm">Dikerjakan</span>
+          </label>
+          <label class="min-h-[56px] px-md py-sm flex items-center gap-sm cursor-pointer">
+            <span class="w-[44px] h-[44px] shrink-0 flex items-center justify-center">
+              <input type="checkbox" class="w-5 h-5 rounded-sm border-control text-primary focus:ring-primary">
+            </span>
+            <span class="flex-1 min-w-0">
+              <span class="block font-body text-body-lg text-ink font-medium" data-design-text-token="body-lg">Siapkan QR form pendaftaran</span>
+              <span class="block font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">Info Session · H-10, 12 Nov</span>
+            </span>
+            <span class="px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm shrink-0" data-design-text-token="label-sm">Belum mulai</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Kelompok 4: Nanti -->
+      <section aria-label="Tugas nanti" class="flex flex-col gap-xs">
+        <div class="flex items-center justify-between px-xs">
+          <h2 class="font-label text-label-sm text-muted font-semibold" data-design-text-token="label-sm">Nanti (2)</h2>
+        </div>
+        <div class="bg-surface border border-line rounded divide-y divide-line">
+          <label class="min-h-[56px] px-md py-sm flex items-center gap-sm cursor-pointer">
+            <span class="w-[44px] h-[44px] shrink-0 flex items-center justify-center">
+              <input type="checkbox" class="w-5 h-5 rounded-sm border-control text-primary focus:ring-primary">
+            </span>
+            <span class="flex-1 min-w-0">
+              <span class="block font-body text-body-lg text-ink font-medium" data-design-text-token="body-lg">Gladi</span>
+              <span class="block font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">Info Session · H-1, 21 Nov</span>
+            </span>
+            <span class="px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm shrink-0" data-design-text-token="label-sm">Belum mulai</span>
+          </label>
+          <label class="min-h-[56px] px-md py-sm flex items-center gap-sm cursor-pointer">
+            <span class="w-[44px] h-[44px] shrink-0 flex items-center justify-center">
+              <input type="checkbox" class="w-5 h-5 rounded-sm border-control text-primary focus:ring-primary">
+            </span>
+            <span class="flex-1 min-w-0">
+              <span class="block font-body text-body-lg text-ink font-medium" data-design-text-token="body-lg">Cek materi Workshop Flutter</span>
+              <span class="block font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">Workshop Flutter · H-7, 28 Nov</span>
+            </span>
+            <span class="px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm shrink-0" data-design-text-token="label-sm">Belum mulai</span>
+          </label>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bilah Bawah HP (Beranda, Event, Tugas, Kalender, Lainnya) -->
+    <nav aria-label="Navigasi bawah" class="fixed bottom-0 inset-x-0 bg-surface border-t border-line grid grid-cols-5 z-40">
+      <a href="../beranda/Beranda.html" class="min-h-[56px] flex flex-col items-center justify-center gap-xs text-muted hover:text-ink">
+        <i data-lucide="home" class="w-5 h-5" stroke-width="1.75" aria-hidden="true"></i>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span>
+      </a>
+      <a href="../detail-event-timeline/DetailEventTimeline.html" class="min-h-[56px] flex flex-col items-center justify-center gap-xs text-muted hover:text-ink">
+        <i data-lucide="flag" class="w-5 h-5" stroke-width="1.75" aria-hidden="true"></i>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Event</span>
+      </a>
+      <a href="#" aria-current="page" class="min-h-[56px] flex flex-col items-center justify-center gap-xs text-primary font-semibold">
+        <i data-lucide="check-square" class="w-5 h-5" stroke-width="1.75" aria-hidden="true"></i>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Tugas</span>
+      </a>
+      <a href="#" class="min-h-[56px] flex flex-col items-center justify-center gap-xs text-muted hover:text-ink">
+        <i data-lucide="calendar-days" class="w-5 h-5" stroke-width="1.75" aria-hidden="true"></i>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Kalender</span>
+      </a>
+      <a href="#" class="min-h-[56px] flex flex-col items-center justify-center gap-xs text-muted hover:text-ink">
+        <i data-lucide="menu" class="w-5 h-5" stroke-width="1.75" aria-hidden="true"></i>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Lainnya</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

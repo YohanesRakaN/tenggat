@@ -1,0 +1,527 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Info Session — Detail Event · Tenggat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'paper': '#F5F7F7',
+        'on-paper': '#132426',
+        'surface': '#FFFFFF',
+        'on-surface': '#132426',
+        'line': '#D9E0E0',
+        'control': '#7C8B8D',
+        'ink': '#132426',
+        'muted': '#566669',
+        'primary': '#0F5C5C',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#DDEDEB',
+        'on-primary-soft': '#132426',
+        'day-h': '#F2B705',
+        'on-day-h': '#132426',
+        'danger': '#B3261E',
+        'on-danger': '#FFFFFF',
+        'danger-soft': '#FBE4E1',
+        'on-danger-soft': '#B3261E',
+        'warning': '#7A5200',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFF1C7',
+        'on-warning-soft': '#7A5200',
+        'success': '#1F6B3A',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DFF2E4',
+        'on-success-soft': '#1F6B3A',
+        'info': '#2A4B9B',
+        'on-info': '#FFFFFF',
+        'info-soft': '#E3EAFB',
+        'on-info-soft': '#2A4B9B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '10px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'ruler-shift': '250ms',
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'ruler-shift': '0ms',
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'ruler-shift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+  <style>
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar Desktop 232px -->
+    <aside class="hidden lg:flex w-[232px] shrink-0 bg-surface border-r border-line flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-lg flex flex-col gap-lg">
+        <!-- Brand -->
+        <div class="flex items-center justify-between px-sm pt-xs">
+          <div class="flex items-center gap-sm">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded bg-primary text-on-primary">
+              <i data-lucide="ruler" class="w-4 h-4" stroke-width="1.75" aria-hidden="true"></i>
+            </span>
+            <span class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Tenggat</span>
+          </div>
+          <span class="font-label text-label-sm text-muted">v1</span>
+        </div>
+
+        <!-- Organisasi & Periode -->
+        <div class="flex flex-col gap-sm pb-lg border-b border-line">
+          <button type="button" class="w-full flex items-center justify-between gap-sm px-md py-sm rounded border border-line bg-paper text-left hover:border-control transition-colors duration-state-change">
+            <div class="min-w-0">
+              <span class="block font-label text-label-sm text-muted" data-design-text-token="label-sm">Organisasi</span>
+              <span class="block font-label text-label-lg text-ink truncate" data-design-text-token="label-lg">GDGoC Gunadarma</span>
+            </div>
+            <i data-lucide="chevrons-up-down" class="w-4 h-4 text-muted shrink-0" stroke-width="1.75" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="w-full flex items-center justify-between gap-sm px-md py-sm rounded border border-line bg-surface text-left hover:border-control transition-colors duration-state-change">
+            <span class="font-label text-label-sm text-ink tabular-nums" data-design-text-token="label-sm">Periode 2026/2027</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-muted shrink-0" stroke-width="1.75" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- Navigasi Utama -->
+        <nav aria-label="Navigasi utama" class="flex flex-col gap-xs">
+          <a href="../beranda/Beranda.html" class="flex items-center gap-md min-h-[44px] px-md rounded text-ink hover:bg-paper font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="home" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Beranda</span>
+          </a>
+          <a href="#" class="flex items-center gap-md min-h-[44px] px-md rounded text-ink hover:bg-paper font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="calendar-days" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Kalender</span>
+          </a>
+          <a href="#" aria-current="page" class="flex items-center gap-md min-h-[44px] px-md rounded bg-primary-soft text-primary font-label text-label-lg">
+            <i data-lucide="flag" class="w-4 h-4 text-primary" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Event</span>
+          </a>
+          <a href="../tugas-saya-mobile/TugasSayaMobile.html" class="flex items-center gap-md min-h-[44px] px-md rounded text-ink hover:bg-paper font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="check-square" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Tugas saya</span>
+          </a>
+          <a href="#" class="flex items-center gap-md min-h-[44px] px-md rounded text-ink hover:bg-paper font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="wallet" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Keuangan</span>
+          </a>
+          <a href="#" class="flex items-center gap-md min-h-[44px] px-md rounded text-ink hover:bg-paper font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="layers" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Template</span>
+          </a>
+          <a href="#" class="flex items-center gap-md min-h-[44px] px-md rounded text-ink hover:bg-paper font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="settings" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Pengaturan</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Footer Sidebar -->
+      <div class="p-lg border-t border-line flex flex-col gap-sm">
+        <div class="flex items-center gap-md">
+          <div class="w-8 h-8 rounded bg-primary-soft text-primary flex items-center justify-center font-label text-label-lg">N</div>
+          <div class="min-w-0">
+            <p class="font-label text-label-lg text-ink truncate" data-design-text-token="label-lg">Nadia</p>
+            <p class="font-label text-label-sm text-muted truncate" data-design-text-token="label-sm">VP Operation</p>
+          </div>
+        </div>
+        <p class="font-label text-label-sm text-muted tabular-nums pt-xs border-t border-line" data-design-text-token="label-sm">Hari ini: 10 Nov 2026</p>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 min-w-0 px-3xl py-2xl max-w-[1208px]">
+      <!-- Breadcrumb -->
+      <div class="mb-md">
+        <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-primary hover:underline">
+          <i data-lucide="arrow-left" class="w-4 h-4" stroke-width="1.75" aria-hidden="true"></i>
+          <span data-design-text-token="label-sm">Kembali ke daftar event</span>
+        </a>
+      </div>
+
+      <!-- Kepala Halaman -->
+      <header class="flex flex-wrap items-start justify-between gap-lg pb-lg">
+        <div class="flex flex-col gap-sm">
+          <div class="flex flex-wrap items-center gap-md">
+            <h1 class="font-headline text-headline-lg text-ink" data-design-text-token="headline-lg">Info Session</h1>
+            <!-- COMPONENT: badge-info -->
+            <span data-component-id="badge-info" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-info-soft text-on-info-soft font-label text-label-sm">
+              <span data-design-text-token="label-sm">Berjalan</span>
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-lg font-body text-body-md text-muted tabular-nums">
+            <span class="inline-flex items-center gap-xs">
+              <i data-lucide="calendar" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">22 Nov 2026 (H-12)</span>
+            </span>
+            <span class="text-line">|</span>
+            <span class="inline-flex items-center gap-xs">
+              <i data-lucide="map-pin" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Auditorium Kampus D</span>
+            </span>
+            <span class="text-line">|</span>
+            <span class="inline-flex items-center gap-xs">
+              <i data-lucide="user" class="w-4 h-4 text-muted" stroke-width="1.75" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">PIC: Nadia</span>
+            </span>
+            <span class="text-line">|</span>
+            <span data-design-text-token="body-md">5 dari 12 tugas selesai</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-md">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-sm min-h-[44px] px-lg py-sm rounded bg-surface text-ink border border-control font-label text-label-lg hover:bg-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change">
+            <i data-lucide="calendar-clock" class="w-4 h-4 text-ink" stroke-width="1.75" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Geser tanggal</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Tabs -->
+      <!-- COMPONENT: tabs-horizontal -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Bagian detail event" class="flex items-center gap-2xl border-b border-line">
+          <button role="tab" id="tab-timeline" aria-selected="true" aria-controls="panel-timeline" tabindex="0" class="min-h-[44px] py-md border-b-2 border-primary text-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Timeline</span>
+          </button>
+          <button role="tab" id="tab-anggaran" aria-selected="false" aria-controls="panel-anggaran" tabindex="-1" class="min-h-[44px] py-md border-b-2 border-transparent text-muted hover:text-ink font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Anggaran</span>
+          </button>
+          <button role="tab" id="tab-info" aria-selected="false" aria-controls="panel-info" tabindex="-1" class="min-h-[44px] py-md border-b-2 border-transparent text-muted hover:text-ink font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Info</span>
+          </button>
+        </div>
+
+        <!-- Panel Timeline -->
+        <div role="tabpanel" id="panel-timeline" aria-labelledby="tab-timeline" tabindex="0" class="pt-2xl flex flex-col gap-2xl">
+          <!-- ELEMEN KHAS: Penggaris Hari H -->
+          <section aria-label="Penggaris Hari H" class="bg-surface border border-line rounded p-2xl">
+            <div class="flex flex-wrap items-center justify-between gap-md mb-2xl">
+              <div>
+                <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Penggaris Hari H</h2>
+                <p class="font-body text-body-md text-muted tabular-nums" data-design-text-token="body-md">Skala mundur menuju 22 Nov 2026 · Garis hari ini pada 10 Nov (H-12)</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-lg font-label text-label-sm text-muted">
+                <span class="inline-flex items-center gap-xs">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-danger inline-block"></span>
+                  <span data-design-text-token="label-sm">Terlambat</span>
+                </span>
+                <span class="inline-flex items-center gap-xs">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-info inline-block"></span>
+                  <span data-design-text-token="label-sm">Dikerjakan</span>
+                </span>
+                <span class="inline-flex items-center gap-xs">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-primary inline-block"></span>
+                  <span data-design-text-token="label-sm">Hari ini (10 Nov)</span>
+                </span>
+                <span class="inline-flex items-center gap-xs">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-day-h inline-block"></span>
+                  <span class="text-ink font-semibold" data-design-text-token="label-sm">Hari H (22 Nov)</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Visual Penggaris Horizontal (H-30 = 0%, H = 81.08%, H+7 = 100%) -->
+            <div class="relative pt-3xl pb-3xl px-lg">
+              <!-- Garis Hari Ini (H-12 = 48.6%) -->
+              <div class="absolute top-0 bottom-0 left-[48.6%] -translate-x-1/2 flex flex-col items-center z-0 pointer-events-none">
+                <span class="px-sm py-xs rounded-sm bg-primary text-on-primary font-label text-label-sm tabular-nums whitespace-nowrap" data-design-text-token="label-sm">Hari ini · H-12</span>
+                <div class="w-1 flex-1 bg-primary"></div>
+              </div>
+
+              <!-- Garis Hari H (H = 81.1%) -->
+              <div class="absolute top-0 bottom-0 left-[81.1%] -translate-x-1/2 flex flex-col items-center z-0 pointer-events-none">
+                <span class="px-sm py-xs rounded-sm bg-day-h text-on-day-h font-label text-label-sm tabular-nums whitespace-nowrap" data-design-text-token="label-sm">Hari H · 22 Nov</span>
+                <div class="w-1 flex-1 bg-day-h"></div>
+              </div>
+
+              <!-- Rel Penggaris -->
+              <div class="relative h-1 bg-line rounded-sm my-xl z-20">
+                <!-- Penanda Tugas: H-14 (8 Nov -> 43.2%) -->
+                <div class="absolute top-1/2 left-[43.2%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                  <div class="w-4 h-4 rounded-sm bg-danger border-2 border-surface"></div>
+                  <div class="mt-lg bg-danger-soft text-on-danger-soft px-sm py-xs rounded-sm font-label text-label-sm whitespace-nowrap tabular-nums">
+                    <span data-design-text-token="label-sm">H-14 · Konfirmasi pembicara</span>
+                  </div>
+                </div>
+
+                <!-- Penanda Tugas: H-10 (12 Nov -> 54.1%) -->
+                <div class="absolute top-1/2 left-[54.1%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                  <div class="w-4 h-4 rounded-sm bg-info border-2 border-surface"></div>
+                  <div class="mt-lg bg-info-soft text-on-info-soft px-sm py-xs rounded-sm font-label text-label-sm whitespace-nowrap tabular-nums">
+                    <span data-design-text-token="label-sm">H-10 · 2 tugas publikasi &amp; QR</span>
+                  </div>
+                </div>
+
+                <!-- Penanda Tugas: H-1 (21 Nov -> 78.4%) -->
+                <div class="absolute top-1/2 left-[78.4%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                  <div class="w-3.5 h-3.5 rounded-sm bg-control border-2 border-surface"></div>
+                </div>
+              </div>
+
+              <!-- Skala Penggaris: H-30, H-14, H-7, H, H+7 -->
+              <div class="relative z-20 bg-surface h-8 mt-3xl border-t border-line">
+                <div class="absolute left-0 top-0 flex flex-col items-start">
+                  <div class="w-px h-2 bg-control"></div>
+                  <span class="font-label text-label-sm text-muted tabular-nums mt-xs" data-design-text-token="label-sm">H-30 · 23 Okt</span>
+                </div>
+                <div class="absolute left-[43.2%] -translate-x-1/2 top-0 flex flex-col items-center">
+                  <div class="w-px h-2 bg-control"></div>
+                  <span class="font-label text-label-sm text-muted tabular-nums mt-xs" data-design-text-token="label-sm">H-14 · 8 Nov</span>
+                </div>
+                <div class="absolute left-[62.2%] -translate-x-1/2 top-0 flex flex-col items-center">
+                  <div class="w-px h-2 bg-control"></div>
+                  <span class="font-label text-label-sm text-muted tabular-nums mt-xs" data-design-text-token="label-sm">H-7 · 15 Nov</span>
+                </div>
+                <div class="absolute left-[81.1%] -translate-x-1/2 top-0 flex flex-col items-center">
+                  <div class="w-px h-2 bg-ink"></div>
+                  <span class="font-label text-label-sm text-ink font-semibold tabular-nums mt-xs" data-design-text-token="label-sm">H · 22 Nov</span>
+                </div>
+                <div class="absolute right-0 top-0 flex flex-col items-end">
+                  <div class="w-px h-2 bg-control"></div>
+                  <span class="font-label text-label-sm text-muted tabular-nums mt-xs" data-design-text-token="label-sm">H+7 · 29 Nov</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Daftar Tugas per Tenggat -->
+          <section aria-label="Daftar tugas per tenggat" class="flex flex-col gap-md">
+            <div class="flex flex-wrap items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Daftar tugas</h2>
+                <span class="font-label text-label-sm text-muted tabular-nums" data-design-text-token="label-sm">6 tugas ditampilkan · 1 terlambat</span>
+              </div>
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-sm min-h-[44px] px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-opacity duration-state-change">
+                <i data-lucide="plus" class="w-4 h-4" stroke-width="1.75" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg">Tambah tugas</span>
+              </button>
+            </div>
+
+            <!-- COMPONENT: table-selectable -->
+            <div data-component-id="table-selectable" data-component-type="table" data-component-variant="selectable" class="w-full bg-surface border border-line rounded overflow-x-auto">
+              <table class="w-full border-collapse text-left">
+                <thead>
+                  <tr class="border-b border-line bg-paper">
+                    <th scope="col" class="w-[44px] px-md py-md">
+                      <input type="checkbox" aria-label="Pilih semua tugas" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </th>
+                    <th scope="col" class="px-md py-md font-label text-label-sm text-muted">
+                      <span data-design-text-token="label-sm">Tugas</span>
+                    </th>
+                    <th scope="col" class="px-md py-md font-label text-label-sm text-muted">
+                      <span data-design-text-token="label-sm">PIC</span>
+                    </th>
+                    <th scope="col" class="px-md py-md font-label text-label-sm text-muted">
+                      <span data-design-text-token="label-sm">Tenggat</span>
+                    </th>
+                    <th scope="col" class="px-md py-md font-label text-label-sm text-muted">
+                      <span data-design-text-token="label-sm">Tanggal</span>
+                    </th>
+                    <th scope="col" class="px-md py-md font-label text-label-sm text-muted">
+                      <span data-design-text-token="label-sm">Status</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-line">
+                  <!-- Baris 1: Terlambat -->
+                  <tr aria-selected="false" class="min-h-[44px] hover:bg-paper transition-colors duration-state-change">
+                    <td class="px-md py-md">
+                      <input type="checkbox" aria-label="Tandai Konfirmasi pembicara selesai" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink font-medium">
+                      <span data-design-text-token="body-md">Konfirmasi pembicara</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink">
+                      <span data-design-text-token="body-md">Raka</span>
+                    </td>
+                    <td class="px-md py-md font-label text-label-sm text-ink tabular-nums">
+                      <span class="px-sm py-xs rounded-sm bg-paper border border-line" data-design-text-token="label-sm">H-14</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-muted tabular-nums">
+                      <span data-design-text-token="body-md">8 Nov 2026</span>
+                    </td>
+                    <td class="px-md py-md">
+                      <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-danger-soft text-on-danger-soft font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Terlambat</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 2 -->
+                  <tr aria-selected="false" class="min-h-[44px] hover:bg-paper transition-colors duration-state-change">
+                    <td class="px-md py-md">
+                      <input type="checkbox" aria-label="Tandai Unggah postingan publikasi selesai" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink font-medium">
+                      <span data-design-text-token="body-md">Unggah postingan publikasi</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink">
+                      <span data-design-text-token="body-md">Salma</span>
+                    </td>
+                    <td class="px-md py-md font-label text-label-sm text-ink tabular-nums">
+                      <span class="px-sm py-xs rounded-sm bg-paper border border-line" data-design-text-token="label-sm">H-10</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-muted tabular-nums">
+                      <span data-design-text-token="body-md">12 Nov 2026</span>
+                    </td>
+                    <td class="px-md py-md">
+                      <span data-component-id="badge-info" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-info-soft text-on-info-soft font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Dikerjakan</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 3 -->
+                  <tr aria-selected="false" class="min-h-[44px] hover:bg-paper transition-colors duration-state-change">
+                    <td class="px-md py-md">
+                      <input type="checkbox" aria-label="Tandai Siapkan QR form pendaftaran selesai" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink font-medium">
+                      <span data-design-text-token="body-md">Siapkan QR form pendaftaran</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink">
+                      <span data-design-text-token="body-md">Dimas</span>
+                    </td>
+                    <td class="px-md py-md font-label text-label-sm text-ink tabular-nums">
+                      <span class="px-sm py-xs rounded-sm bg-paper border border-line" data-design-text-token="label-sm">H-10</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-muted tabular-nums">
+                      <span data-design-text-token="body-md">12 Nov 2026</span>
+                    </td>
+                    <td class="px-md py-md">
+                      <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Belum mulai</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 4 -->
+                  <tr aria-selected="false" class="min-h-[44px] hover:bg-paper transition-colors duration-state-change">
+                    <td class="px-md py-md">
+                      <input type="checkbox" aria-label="Tandai Gladi selesai" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink font-medium">
+                      <span data-design-text-token="body-md">Gladi</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink">
+                      <span data-design-text-token="body-md">Nadia</span>
+                    </td>
+                    <td class="px-md py-md font-label text-label-sm text-ink tabular-nums">
+                      <span class="px-sm py-xs rounded-sm bg-paper border border-line" data-design-text-token="label-sm">H-1</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-muted tabular-nums">
+                      <span data-design-text-token="body-md">21 Nov 2026</span>
+                    </td>
+                    <td class="px-md py-md">
+                      <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Belum mulai</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 5: Hari H -->
+                  <tr aria-selected="false" class="min-h-[44px] hover:bg-paper transition-colors duration-state-change">
+                    <td class="px-md py-md">
+                      <input type="checkbox" aria-label="Tandai Operator OBS dan presentasi selesai" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink font-medium">
+                      <span data-design-text-token="body-md">Operator OBS dan presentasi</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink">
+                      <span data-design-text-token="body-md">Dimas</span>
+                    </td>
+                    <td class="px-md py-md font-label text-label-sm text-ink tabular-nums">
+                      <span class="px-sm py-xs rounded-sm bg-day-h text-on-day-h font-semibold" data-design-text-token="label-sm">H</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-muted tabular-nums">
+                      <span data-design-text-token="body-md">22 Nov 2026</span>
+                    </td>
+                    <td class="px-md py-md">
+                      <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Belum mulai</span>
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 6: Hari H -->
+                  <tr aria-selected="false" class="min-h-[44px] hover:bg-paper transition-colors duration-state-change">
+                    <td class="px-md py-md">
+                      <input type="checkbox" aria-label="Tandai Kirim form feedback selesai" class="w-4 h-4 rounded-sm border-control text-primary focus:ring-primary">
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink font-medium">
+                      <span data-design-text-token="body-md">Kirim form feedback</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-ink">
+                      <span data-design-text-token="body-md">Salma</span>
+                    </td>
+                    <td class="px-md py-md font-label text-label-sm text-ink tabular-nums">
+                      <span class="px-sm py-xs rounded-sm bg-day-h text-on-day-h font-semibold" data-design-text-token="label-sm">H</span>
+                    </td>
+                    <td class="px-md py-md font-body text-body-md text-muted tabular-nums">
+                      <span data-design-text-token="body-md">22 Nov 2026</span>
+                    </td>
+                    <td class="px-md py-md">
+                      <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-paper border border-line text-muted font-label text-label-sm">
+                        <span data-design-text-token="label-sm">Belum mulai</span>
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>
