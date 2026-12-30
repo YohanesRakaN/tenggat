@@ -2,7 +2,7 @@
 import { ApiError } from "./api-error";
 import { addDays, diffDays } from "./dates";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8080/api";
+const API = process.env.NEXT_PUBLIC_API_URL || "https://tenggat-three.vercel.app/api";
 
 async function request(path, { method = "GET", body } = {}) {
   let res;

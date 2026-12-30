@@ -23,12 +23,12 @@ src/lib/            aturan murni (tanggal, anggaran, bentrok, geser tanggal, per
 
 ## Data
 
-Semua data berasal dari API di `backend/`; kontraknya ada di `backend/API.md`. Jalankan backend lebih dulu, lalu buka frontend di alamat yang sama dengan `WEB_ORIGIN` (bawaan `http://localhost:3000`).
+Semua data berasal dari API di `backend/`; kontraknya ada di `backend/API.md`. Buka frontend di alamat yang sama dengan `WEB_ORIGIN` di backend (bawaan `http://localhost:3000`), karena alamat lain ditolak CORS.
 
-Alamat API bawaan adalah `http://localhost:8080/api`. Untuk menggantinya, buat `.env.local`:
+Alamat API bawaan adalah `https://tenggat-three.vercel.app/api`. Untuk memakai backend lokal, jalankan backend lalu buat `.env.local`:
 
 ```text
-NEXT_PUBLIC_API_URL=http://localhost:9000/api
+NEXT_PUBLIC_API_URL=http://localhost:8080/api
 ```
 
 - API menyimpan periode sebagai teks di tiap event, jadi daftar periode disusun dari event yang ada.
