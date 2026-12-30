@@ -56,6 +56,11 @@ func main() {
 
 	// 4. Jalankan server. Alamat localhost membuat API hanya bisa dibuka
 	// dari komputer ini, karena belum ada login.
+
+	port := os.Getenv("PORT")
+	if port == "" {
+		port = "8080"
+	}
 	host := os.Getenv("HOST")
 	if host == "" {
 		host = "localhost"
